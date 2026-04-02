@@ -1,0 +1,27 @@
+# Xcode — user-specific
+xcuserdata/
+*.xcuserstate
+
+# Xcode — build products & intermediates (CLI `-derivedDataPath ./build`, etc.)
+build/
+DerivedData/
+
+# Xcode — misc
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+
+# Swift Package Manager (if you add packages later)
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+Packages/
+
+# macOS
+.DS_Store
+
+# Archives
+*.xcarchive
